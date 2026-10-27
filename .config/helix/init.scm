@@ -65,6 +65,19 @@
 (keymap (global)
   (normal (space (m ":rust-analyzer-expand-macro"))))
 
+(require "plugins/rustowl.scm")
+(keymap (global)
+  (normal
+    (space
+      (O
+        (o ":rustowl-select")
+        (l ":rustowl-select-lifetime")
+        (b ":rustowl-select-borrows")
+        (m ":rustowl-select-moves")
+        (e ":rustowl-select-errors")
+        (i ":rustowl-info")
+        (a ":rustowl-analyze")))))
+
 (require "plugins/searcher.scm")
 (keymap (global)
   (normal (space (S ":search-duckduckgo"))))

@@ -29,6 +29,14 @@ install-hx-plugin-oil:
 install-hx-plugin-showkeys:
     forge pkg install --git https://github.com/HeitorAugustoLN/showkeys.hx.git
 
+rustowl_toolchain := "nightly-2026-01-16"
+
+[group('helix')]
+install-rustowl:
+    rustup toolchain install {{rustowl_toolchain}} --profile minimal \
+        --component rust-src,rustc-dev,llvm-tools
+    cargo +{{rustowl_toolchain}} install rustowl --locked
+
 install-dotfiles:
     stow .
 
