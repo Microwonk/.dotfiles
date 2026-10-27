@@ -1,6 +1,8 @@
+(require "steel-pty/term.scm")
 (require "helix/keymaps.scm")
 (require "helix/configuration.scm")
 
+(set-terminal-fraction 9/10)
 (define-lsp "steel-language-server" (command "steel-language-server") (args '()))
 (define-language "scheme"
   (language-servers '("steel-language-server")))
@@ -26,39 +28,29 @@
           (p ":oil-paste")
           (c ":oil-clipboard-clear"))))))
 
-(require "forest/forest.scm")
-(forest-configure! 'left #:ignore (list ".git" "target"))
-(forest-set-style! 'snacks)
-(forest-set-sidebar-bg! #:focused "#1e1e2e" #:unfocused "#181825")
+; (require "plugins/git.scm")
 
-(keymap (global)
-  (normal (space (E ":forest-open"))))
-
-(require "showkeys/showkeys.scm")
-
-(require "plugins/git.scm")
-
-(keymap (global)
-  (normal
-    (space
-      (g
-        (d ":git-diff")
-        (D ":git-diff-all")
-        (c ":git-commit")
-        (C ":git-commit-apply")
-        (t
-         (s ":git-insert-trailer-signed-off-by")
-         (r ":git-insert-trailer-reviewed-by")
-         (t ":git-insert-trailer-tested-by")
-         (a ":git-insert-trailer-acked-by")
-         (b ":git-insert-trailer-reported-by")
-         (c ":git-insert-trailer-co-authored-by")
-         (u ":git-insert-trailer-suggested-by"))
-        (s
-          (a ":git-stage")
-          (A ":git-stage-all")
-          (u ":git-unstage")
-          (U ":git-unstage-all"))))))
+; (keymap (global)
+;   (normal
+;     (space
+;       (g
+;         (d ":git-diff")
+;         (D ":git-diff-all")
+;         (c ":git-commit")
+;         (C ":git-commit-apply")
+;         (t
+;          (s ":git-insert-trailer-signed-off-by")
+;          (r ":git-insert-trailer-reviewed-by")
+;          (t ":git-insert-trailer-tested-by")
+;          (a ":git-insert-trailer-acked-by")
+;          (b ":git-insert-trailer-reported-by")
+;          (c ":git-insert-trailer-co-authored-by")
+;          (u ":git-insert-trailer-suggested-by"))
+;         (s
+;           (a ":git-stage")
+;           (A ":git-stage-all")
+;           (u ":git-unstage")
+;           (U ":git-unstage-all"))))))
 
 (require "plugins/rust-analyzer.scm")
 

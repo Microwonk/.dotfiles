@@ -1,3 +1,4 @@
 inherits = "gruvbox"
 
-"ui.background" = { }
+[palette]
+bg0 = "#121212"
