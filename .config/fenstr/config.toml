@@ -1,14 +1,14 @@
 exec = [
     "frostd",
     "koopa",
-    "wl-paste --watch cliphist store",
     "ladn",
 ]
 
 [layout]
-gaps_inner = 2
+gaps_inner = 0
 gaps_outer = 0
 border_width = 2
+tiling = "dwindle"
 
 [input.keyboard]
 layout = "us,de"
@@ -25,11 +25,6 @@ floating = true
 
 [[output]]
 name = "DP-1"
-mode = "2560x1440@240.000"
-
-[wallpaper]
-path = "~/.config/wallpapers/space.jpg"
-mode = "fill"
 
 [session]
 restore = true
@@ -41,7 +36,7 @@ relaunch_per_window = ["com.mitchellh.ghostty"]
 "Mod+b" = "exec zen-browser"
 "Mod+q" = "kill"
 "Mod+d" = "exec funzl"
-"Mod+v" = "exec funzl --bang v"
+"Mod+v" = "exec funzl --bang cb"
 "Mod+c" = "exec funzl --bang c"
 "Mod+z" = "exec funzl --bang zj"
 "Mod+Alt+l" = "exec ladn lock"
@@ -49,7 +44,6 @@ relaunch_per_window = ["com.mitchellh.ghostty"]
 "Mod+Alt+w" = "exec ghostty --class=koopa.impala -e impala"
 "Mod+Alt+a" = "exec ghostty --class=koopa.wiremix -e wiremix -v output"
 "Mod+Shift+c" = "reload"
-"Mod+Shift+e" = "exec swaynag -t warning -m 'You pressed the exit shortcut. Do you really want to exit fenstr? This will end your Wayland session.' -B 'Yes, exit fenstr' '/home/mw/Dev/fenstr/target/release/fenstrctl exit'"
 
 "Mod+h" = "focus left"
 "Mod+j" = "focus down"
@@ -100,6 +94,7 @@ relaunch_per_window = ["com.mitchellh.ghostty"]
 "Mod+minus" = "scratchpad show"
 "Mod+Tab" = "scratchpad cycle"
 "Mod+o" = "overview toggle"
+"Mod+Shift+t" = "tiling toggle"
 
 "Mod+r" = "mode resize"
 "Mod+x" = 'mode "exit[(s)uspend|(p)oweroff|(r)eboot|(l)ogout]"'
@@ -111,9 +106,9 @@ relaunch_per_window = ["com.mitchellh.ghostty"]
 "XF86MonBrightnessDown" = "exec brightnessctl set 5%-"
 "XF86MonBrightnessUp" = "exec brightnessctl set 5%+"
 
-"Mod+s" = "exec ~/.config/scripts/screenshot.sh selection"
-"Mod+Shift+s" = "exec ~/.config/scripts/screenshot.sh fullscreen"
-"Mod+Alt+s" = "exec ~/.config/scripts/screenshot.sh active"
+"Mod+s" = "screenshot area"
+"Mod+Shift+s" = "screenshot screen"
+"Mod+Alt+s" = "screenshot window"
 
 [modes.resize]
 "h" = "resize shrink width 2 ppt"

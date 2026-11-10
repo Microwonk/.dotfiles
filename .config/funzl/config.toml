@@ -14,10 +14,5 @@ url = "https://doc.rust-lang.org/std/?search={}"
 
 [bangs.zj]
 name = "Zellij"
-suggest = "zellij list-sessions --short"
+suggest = "zellij list-sessions --short | sort"
 exec = "~/.config/scripts/zellij-funzl.sh {}"
-
-[bangs.v]
-name = "Clipboard"
-suggest = 'cliphist list | sed "s/^\([0-9]*\)\t\(.*\)$/\2  #\1/"'
-exec = 'v={}; cliphist decode "${v##*#}" | wl-copy'

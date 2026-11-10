@@ -1,11 +1,19 @@
 terminal = "ghostty"
 
+[wallpaper]
+path = "~/.config/wallpapers/forest.jpg"
+mode = "fill"
+
 [palette]
-background = "#141414"
-surface = "#3a2a24"
-overlay = "#953b28"
-text = "#f0e6d2"
-subtext = "#8aa39b"
-accent = "#b65c42"
-secondary = "#953b28"
-urgent = "#b05a5a"
+from = "wallpaper"
+scheme = "dark"
+
+# [palette]
+# background = "#141414"
+# surface = "#3a2a24"
+# overlay = "#953b28"
+# text = "#f0e6d2"
+# subtext = "#8aa39b"
+# accent = "#b65c42"
+# secondary = "#953b28"
+# urgent = "#b05a5a"
