@@ -25,14 +25,15 @@ floating = true
 
 [[output]]
 name = "DP-1"
+mode = "5120x2160@59.97"
 
 [session]
 restore = true
 autosave = true
-relaunch_per_window = ["com.mitchellh.ghostty"]
+relaunch_per_window = ["com.mitchellh.ghostty", "alacritty"]
 
 [bindings]
-"Mod+t" = "exec ghostty"
+"Mod+t" = "exec $TERMINAL"
 "Mod+b" = "exec zen-browser"
 "Mod+q" = "kill"
 "Mod+d" = "exec funzl"
@@ -40,9 +41,9 @@ relaunch_per_window = ["com.mitchellh.ghostty"]
 "Mod+c" = "exec funzl --bang c"
 "Mod+z" = "exec funzl --bang zj"
 "Mod+Alt+l" = "exec ladn lock"
-"Mod+Alt+b" = "exec ghostty --class=koopa.bluetui -e bluetui"
-"Mod+Alt+w" = "exec ghostty --class=koopa.impala -e impala"
-"Mod+Alt+a" = "exec ghostty --class=koopa.wiremix -e wiremix -v output"
+"Mod+Alt+b" = "exec $TERMINAL --class=koopa.bluetui -e bluetui"
+"Mod+Alt+w" = "exec $TERMINAL --class=koopa.impala -e impala"
+"Mod+Alt+a" = "exec $TERMINAL --class=koopa.wiremix -e wiremix -v output"
 "Mod+Shift+c" = "reload"
 
 "Mod+h" = "focus left"
