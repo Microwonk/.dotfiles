@@ -1,4 +1,4 @@
-terminal = "ghostty"
+terminal = "alacritty"
 
 [wallpaper]
 path = "~/.config/wallpapers/forest.jpg"

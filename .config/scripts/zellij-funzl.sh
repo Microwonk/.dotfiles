@@ -7,4 +7,4 @@ id=$(fenstrctl --json get tree | jq -r --arg t "$title" '.. | objects | select(.
 if [ -n "$id" ]; then
   exec fenstrctl focus window "$id"
 fi
-exec ghostty --title="$title" -e zellij attach --create "$session"
+exec alacritty --title="$title" -e zellij attach --create "$session"
