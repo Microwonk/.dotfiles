@@ -52,6 +52,22 @@
 ;           (u ":git-unstage")
 ;           (U ":git-unstage-all"))))))
 
+(require "plugins/mergetool.scm")
+
+(keymap (global)
+  (normal
+    (space
+      (M
+        (n ":merge-next")
+        (p ":merge-prev")
+        (o ":merge-ours")
+        (t ":merge-theirs")
+        (b ":merge-base")
+        (a ":merge-both")
+        (x ":merge-none")
+        (d ":merge-done")
+        (q ":merge-abort")))))
+
 (require "plugins/rust-analyzer.scm")
 
 (keymap (global)
